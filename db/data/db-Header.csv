@@ -1,0 +1,4 @@
+ID,pr_no,req_name,dept,req_date,Currency,Total_amount,Status
+a1b2c3d4-e111-4a11-9a11-111111111111,PR-2026-000001,John Smith,IT,2026-07-01,INR,282020,Draft
+b2c3d4e5-e222-4b22-9b22-222222222222,PR-2026-000002,David Miller,Finance,2026-06-02,INR,479788,Submitted
+c3d4e5f6-e333-4c33-9c33-333333333333,PR-2026-000003,Sarah Johnson,HR,2026-06-03,INR,431880,Approved

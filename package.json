@@ -1,0 +1,48 @@
+{
+  "name": "zpurchasedetails",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cap-js/attachments": "^3.13.1",
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4",
+    "@sap/cds-dk": "^9"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "[development]":{
+      "auth":{
+        "kind":"mocked",
+        "users":{
+          "Manager":{
+            "password":"Manager",
+            "roles":[
+              "ManagerRole"
+            ]
+          },
+          "Employee":{
+        "password":"Employee",
+        "roles":["EmployeeRole"]
+      },
+      "Admin":{
+        "password":"Admin",
+        "roles":["AdminRole"]
+      }
+    }
+  }
+      },
+      "[production]": {
+        "auth": "xsuaa"
+      },
+      "connectivity": true,
+      "destinations": true
+    }
+  }
+}

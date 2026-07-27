@@ -1,0 +1,33 @@
+{
+  "xsappname":"ZPURCHASEDETAILS",
+  "tenant-mode":"dedicated",
+  "scopes": [{
+    "name":"$XSAPPNAME.EmployeeRole",
+    "description":"Employee Role"
+  },
+  {
+    "name":"$XSAPPNAME.ManagerRole",
+    "description":"Manager Role"
+  },
+  {
+    "name":"$XSAPPNAME.AdminRole",
+    "description":"Admin Role"
+  }
+],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name":"EmployeeRole",
+      "scope-references":["$XSAPPNAME.EmployeeRole"]
+    },
+    {
+      "name":"ManagerRole",
+      "scope-references":["$XSAPPNAME.ManagerRole"]
+    },
+    {
+      "name":"AdminRole",
+      "scope-references":["$XSAPPNAME.AdminRole"]
+    }
+  ],
+  "authorities-inheritance": false
+}
